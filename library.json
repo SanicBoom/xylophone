@@ -52,5 +52,295 @@
     "soft_mallets_g5_pp_01_far": "soft-mallets/Xylo_Soft_G5_pp_01_far.wav",
     "soft_mallets_g6_ff_01_far": "soft-mallets/Xylo_Soft_G6_ff_01_far.wav",
     "soft_mallets_g6_pp_01_far": "soft-mallets/Xylo_Soft_G6_pp_01_far.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "G3",
+      "sample": "hard_mallets_g3_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "hard_mallets_g3_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "medium_mallets_g3_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "medium_mallets_g3_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "soft_mallets_g3_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "soft_mallets_g3_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "hard_mallets_c4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "hard_mallets_c4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "medium_mallets_c4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "medium_mallets_c4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C4",
+      "sample": "soft_mallets_c4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "soft_mallets_c4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G4",
+      "sample": "hard_mallets_g4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G4",
+      "sample": "hard_mallets_g4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G4",
+      "sample": "medium_mallets_g4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G4",
+      "sample": "medium_mallets_g4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G4",
+      "sample": "soft_mallets_g4_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G4",
+      "sample": "soft_mallets_g4_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C5",
+      "sample": "hard_mallets_c5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "hard_mallets_c5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C5",
+      "sample": "medium_mallets_c5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "medium_mallets_c5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C5",
+      "sample": "soft_mallets_c5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "soft_mallets_c5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G5",
+      "sample": "hard_mallets_g5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "hard_mallets_g5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G5",
+      "sample": "medium_mallets_g5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "medium_mallets_g5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G5",
+      "sample": "soft_mallets_g5_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "soft_mallets_g5_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C6",
+      "sample": "hard_mallets_c6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "hard_mallets_c6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C6",
+      "sample": "medium_mallets_c6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "medium_mallets_c6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C6",
+      "sample": "soft_mallets_c6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "soft_mallets_c6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G6",
+      "sample": "hard_mallets_g6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G6",
+      "sample": "hard_mallets_g6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G6",
+      "sample": "medium_mallets_g6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G6",
+      "sample": "medium_mallets_g6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G6",
+      "sample": "soft_mallets_g6_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "G6",
+      "sample": "soft_mallets_g6_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C7",
+      "sample": "hard_mallets_c7_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C7",
+      "sample": "hard_mallets_c7_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C7",
+      "sample": "medium_mallets_c7_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C7",
+      "sample": "medium_mallets_c7_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "C7",
+      "sample": "soft_mallets_c7_ff_01_far",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C7",
+      "sample": "soft_mallets_c7_pp_01_far",
+      "loVel": 0,
+      "hiVel": 63
+    }
+  ]
 }
